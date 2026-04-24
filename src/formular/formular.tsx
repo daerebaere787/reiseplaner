@@ -66,6 +66,7 @@ function Formular() {
                             id="tage"
                             type="number"
                             required
+                            min={1}
                             placeholder="z.B. 5"
                             value={tage}
                             onChange={(event) => setTage(Number(event.target.value))}
